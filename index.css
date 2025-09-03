@@ -1,0 +1,700 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+header{
+    height: 10vh;
+    width: 100%;
+    background-color: #defd7f;
+    color: #6b52df;
+    font-size: 1rem;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    gap: 10rem;
+    padding: 20px 80px;
+}
+nav {
+height: 20vh;
+width: 100%;
+display: flex;
+justify-content: center;
+gap:  15rem;
+padding: 20px 30px;
+.span {
+     color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+.get-started{
+    height: 5vh;
+    width: 12%;
+    background-color: #defd7f;
+    border-radius: 0.5rem;
+    text-align: center;
+    text-decoration: none;
+    font-size: large;
+    font-weight: 700;
+    padding: 0.5rem;
+}
+}
+section{
+    height: 70vh;
+    width: 100%;
+    display: flex;
+    border-radius: 2rem 0 0 0;
+}
+.right {
+    height: 100%;
+    width: 45%;
+    border-radius: 3rem 0 0 0;
+    background-color: #defd7f;
+    position: relative;
+    img{
+    position: absolute;
+    left: 15rem;
+    bottom: 0.5rem;
+    overflow: hidden;
+}
+}
+.left {
+  height: 100%;
+    width: 55%;
+    background-color:#6b52df;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    position: relative;
+    h1{
+        font-size: 4.5rem;
+        font-weight: 600;
+        color: #defd7f;
+        padding: 2rem 3rem;
+   }
+   p{
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: white;
+    padding:0 3rem;
+   }
+   .get-started-Today{
+    height: 7vh;
+    width: 30%;
+    background-color: #defd7f;
+    border-radius: 0.5rem;
+    text-align: center;
+    font-size: large;
+    font-weight: 700;
+    position: absolute;
+    top: 23rem;
+    left: 3rem;
+    padding: 1rem 2rem 1rem 1rem;
+}
+img {
+    position: absolute;
+    right: 1rem;
+}
+}
+.hero {
+    height: 50vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+p{
+    font-weight: 400;
+    font-size: 2.25rem;
+    position: absolute;
+    top: 1rem;
+    left: 28rem;
+}
+.img{
+    display: flex;
+    justify-content: center;
+    gap: 7rem;
+}
+}
+article{
+    height: 80vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    position: relative;
+.our-vision{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 1rem;
+    position: relative;
+    left: 10rem;
+    right: 3rem;
+p{
+    font-size: 1.25rem ;
+    font-weight: 400;
+}
+h1{
+    font-size: 3.75rem;
+    font-weight: 400;
+}
+.learn-more{
+    height: 7vh;
+    width: 23%;
+    background-color: #defd7f;
+    border-radius: 0.5rem;
+    text-align: center;
+    font-size: 0.857rem;
+    font-weight: 700;
+    position: absolute;
+    bottom: 5rem;
+    left: 4rem;
+    padding: 1rem;
+}
+}
+.photo{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    position: relative;
+.shape{
+    position: absolute;
+    left: 3rem;
+}
+.woman{
+    position: absolute;
+    top: 6rem;
+    left: 8rem;
+    border-radius: 1rem;
+}
+.experience{
+    height: 15vh;
+    width: 35%;
+    background-color: #defd7f;
+    display: flex;
+    flex-direction: row;
+    border-radius: 0.5rem;
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 400;
+    padding: 2rem;
+    position: absolute;
+    bottom: 2rem;
+    right: 5rem;
+.btn b{
+    color: #6b52df;
+    font-size: 3.2rem;
+    font-weight: 800;
+    text-align: center;
+}
+}
+}
+}
+.grand{
+    height: 90vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    position: relative;
+    .lft{
+        height: 100%;
+        width: 50%;
+        display: flex;
+        position: relative;
+        right: 4rem;
+      .shape{
+        position: absolute;
+        top: 5rem;
+        left: 15rem;
+      }  
+      .business{
+        overflow: hidden;
+        position: absolute;
+        top: 5rem;
+        left: 20rem;
+        border-radius: 1rem;
+      }
+    }
+    .rhit{
+        height: 100%;
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 4rem;
+        position: absolute;
+        top: 7rem;
+        left: 47rem;
+        p{
+            font-size: 1.25rem;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+        h1{
+            font-size: 3.75rem;
+            font-weight: 400;
+        }
+        .learn-more{
+            height: 7vh;
+            width: 23%;
+            background-color: #defd7f;
+            border-radius: 0.5rem;
+            text-align: center;
+            font-size: 0.857rem;
+            font-weight: 700;
+            position: absolute;
+            bottom: 9rem;
+            left: 4rem;
+            padding: 1rem;
+        }
+    }
+}
+aside{
+    height: 90vh;
+    width: 100%;
+    background-color: #defd7f;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+
+    .start{
+        font-size: 3.75rem;
+        font-weight: 400;
+        position: absolute;
+        top: 3rem;
+        left: 25rem;
+        position: relative;
+    }
+    .mid{
+        font-size: 1.25rem;
+        font-weight: 300;
+        line-height: 2rem;
+        .one{
+            position: absolute;
+            top: 12rem;
+            left: 15rem;
+
+        ul {
+  list-style-type: '\2713 ' ; 
+}
+        }
+        .two{
+            position: absolute;
+            top: 12rem;
+            right: 25rem;
+             ul {
+  list-style-type: '\2713 ' ; 
+}
+        }
+
+    }
+    .end{
+        display: flex;
+        justify-content: center;
+        position: relative;
+       .year{
+        height: 23vh;
+        width: 18%;
+        background-color: #6b52df;
+        border-radius: 1rem;
+        position: absolute;
+        top: 22rem;
+        left: 14rem;
+        text-align: center;
+        padding: 2rem;
+        .fif{
+            font-weight: 700;
+            font-size: 3rem;
+            color: #defd7f;
+        }
+        p{
+            font-weight: 400;
+            font-size: 1.25rem;
+            color: white;
+        }
+
+       }
+       .user{
+        height: 23vh;
+        width: 18%;
+        background-color: #6b52df;
+        border-radius: 1rem;
+        position: absolute;
+        top: 22rem;
+        left: 32rem;
+        text-align: center;
+        padding: 2rem;
+        .ninty{
+            font-weight: 700;
+            font-size: 3rem;
+            color: #defd7f;
+        }
+        p{
+          font-weight: 400;
+            font-size: 1.25rem;
+            color: white;   
+        }
+       }
+       .hired{
+        height: 23vh;
+        width: 18%;
+        background-color: #6b52df;
+        border-radius: 1rem;
+        position: absolute;
+        top: 22rem;
+        right: 28rem;
+        text-align: center;
+        padding: 2rem;
+       }
+       .eight{
+         font-weight: 700;
+         font-size: 3rem;
+         color: #defd7f;
+        }
+        p{
+           font-weight: 400;
+            font-size: 1.25rem;
+            color: white;   
+        }
+        .company{
+        height: 23vh;
+        width: 18%;
+        background-color: #6b52df;
+        border-radius: 1rem;
+        position: absolute;
+        top: 22rem;
+        right: 10rem;
+        text-align: center;
+        padding: 2rem;
+
+        }
+        .ten{
+        font-weight: 700;
+         font-size: 3rem;
+         color: #defd7f;
+        }
+        p{
+            font-weight: 400;
+            font-size: 1.25rem;
+            color: white;   
+
+        }
+
+       }
+
+    
+    }
+    .container{
+        height: 90vh;
+        width: 100%;
+        background-image: url(./group-people-working-out-business-plan-office-4.jpg);
+        background-size: cover;
+        position: relative;
+        
+        
+        .ready{
+            height: 60vh;
+            width: 38%;
+            background-color: #defd7f;
+            color: black;
+            display: flex;
+            gap: 2rem;
+            
+            flex-direction: column;
+            padding: 4rem 2rem;
+            border-radius: 1rem;
+            position: absolute;
+            top: 10rem;
+            right: 10rem;
+            h1{
+                font-weight: 400;
+                font-size: 3.75rem;
+            }
+            p{
+                font-size: 1.125rem;
+            }
+            a{
+                color: black;
+            }            
+        }
+    }
+    .team{
+        height: 120vh;
+        width: 100%;
+        background-color: #6b52df;
+        position: relative;
+        .update{
+            font-size: 3.75rem;
+            color: white;
+            position: absolute;
+            top: 6rem;
+            left: 10rem;
+
+        .mail{
+            display: flex;
+            flex-direction: column;
+        }
+        }
+        input{
+            height: 8vh;
+            width: 30%;
+            background-color: #6b52df;
+            position: absolute;
+            top: 3rem;
+            right: 10rem;
+            border: 2px solid white;
+            border-radius: 3rem;
+        }
+        a{
+            height: 8vh;
+            width: 30%;
+            background-color: #defd7f;
+            position: absolute;
+            top: 8rem;
+            right: 10rem;
+            border-radius: 3rem;
+            text-align: center;
+            padding: 1rem 0;
+        }
+        .our{
+            width: 50%;
+            font-size: 3.75rem;
+            font-weight: 400;
+            color: white;
+            position: absolute;
+            top: 25rem;
+            left: 30rem;
+        }
+    }
+    .card{
+        display: flex;
+        position: relative;
+    
+        .nat{
+        height: 40vh;
+        width: 18%;
+        background-color: white;
+        border-radius: 1rem;
+        position: absolute;
+        top: 40rem;
+        left: 7rem;
+        padding: 2rem;
+        text-align: center;
+        
+         img{
+            border-radius: 60%;
+        }
+        }
+        .jeinne{
+        height: 40vh;
+        width: 18%;
+        background-color: white;
+        border-radius: 1rem;
+        position: absolute;
+        top: 40rem;
+        left: 25rem;
+        padding: 2rem;
+        text-align: center;
+        
+         img{
+            border-radius: 60%;
+        }
+        }
+        .ann{
+        height: 40vh;
+        width: 18%;
+        background-color: white;
+        border-radius: 1rem;
+        position: absolute;
+        top: 40rem;
+        right: 35rem;
+        padding: 2rem;
+        text-align: center;
+        
+         img{
+            border-radius: 60%;
+        }
+        }
+        .james{
+        height: 40vh;
+        width: 18%;
+        background-color: white;
+        border-radius: 1rem;
+        position: relative;
+        top: 40rem;
+        left: 61rem;
+        padding: 2rem;
+        text-align: center;
+        
+         img{
+            border-radius: 60%;
+        }
+        }
+    }
+    .rest-team{
+        height: 70vh;
+        width: 100%;
+        background-color: white;
+        display: flex;
+        position: relative;
+        overflow: hidden;
+
+        .monica{
+        height: 40vh;
+        width: 18%;
+        background-color: white;
+        border-radius: 1rem;
+        position: absolute;
+        top: 10rem;
+        left: 7rem;
+        padding: 2rem;
+        text-align: center;
+        
+         img{
+            border-radius: 60%;
+        }
+        }
+        .walter{
+        height: 40vh;
+        width: 18%;
+        background-color: white;
+        border-radius: 1rem;
+        position: absolute;
+        top: 10rem;
+        left: 25rem;
+        padding: 2rem;
+        text-align: center;
+        
+         img{
+            border-radius: 60%;
+        }
+        }
+        .bob{
+        height: 40vh;
+        width: 18%;
+        background-color: white;
+        border-radius: 1rem;
+        position: absolute;
+        top: 10rem;
+        right: 35rem;
+        padding: 2rem;
+        text-align: center;
+        
+         img{
+            border-radius: 60%;
+        }
+        }
+        .mila{
+        height: 40vh;
+        width: 18%;
+        background-color: white;
+        border-radius: 1rem;
+        position: relative;
+        top: 10rem;
+        left: 61rem;
+        padding: 2rem;
+        text-align: center;
+        
+         img{
+            border-radius: 60%;
+        }
+        }
+        }
+          footer{
+        height: 80vh;
+        width: 100%;
+        background-color: black;
+        border-radius: 1rem 1rem 0 0;
+        position: relative;
+        
+
+        .mission{
+            width: 50%;
+            color: white;
+            position: absolute;
+            top: 10rem;
+            left: 7rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            p{
+                font-size: 1.5rem;
+                font-weight: 400;
+            }
+            a{
+                color: white;
+            }
+            
+        }
+        .help{
+            color: white;
+            position: absolute;
+            top: 9rem;
+            right: 40rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            
+            font-size: 1.25rem;
+            font-weight: 400;
+            a{
+                text-decoration: none;
+                color: white;
+            }
+            
+    }
+    .touch{
+          color: white;
+                position: absolute;
+                top: 10rem;
+                right: 15rem;
+                display: flex;
+                flex-direction: column;
+                gap: 2px;
+                  font-size: 1.25rem;
+            font-weight: 400;
+               a{
+                text-decoration: none;
+                color: white;
+            }
+    }
+    .long{
+        position: absolute;
+        bottom: 7rem;
+
+    }
+       .last{
+        position: absolute;
+        bottom: 3rem;
+        left: 4rem;
+        
+        a{
+            color: white;
+            text-decoration: none;
+                 font-size: 1.25rem;
+            font-weight: 400;
+        }
+    }
+    .nice{
+        position: absolute;
+        bottom: 3rem;
+        right: 10rem;
+        color: white;
+             font-size: 1.25rem;
+            font-weight: 400;
+    }
+  
+
+
+
+}
+    
